@@ -10,7 +10,7 @@ import { Label } from "@/components/ui/label/label";
 import { Textarea } from "@/components/ui/textarea/textarea";
 import { FormField } from "@/components/ui/form-field";
 import Button from "@/components/ui/button/Button";
-import { showApiError, showError, showSuccess } from "@/lib/utils/toast";
+import { showApiError, showSuccess } from "@/lib/utils/toast";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { MESSAGES } from "@/components/common/constants/utlis";

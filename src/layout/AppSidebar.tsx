@@ -167,7 +167,7 @@ const AppSidebar: React.FC = () => {
         },
       ];
     }
-  }, [isLoggedIn, handleLogout]);
+  }, [isLoggedIn]);
 
   const renderMenuItems = (
     items: NavItem[],

@@ -1,6 +1,5 @@
 'use client'
 import React, { useEffect } from "react";
-import { useModal } from "@/hooks/useModal";
 import ComponentCard from "@/components/common/ComponentCard";
 import Button from "@/components/ui/button/Button";
 import { Plus } from "lucide-react";
